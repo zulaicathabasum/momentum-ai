@@ -1,0 +1,26 @@
+{
+  "match_id": "ipl2025_final",
+  "title": "IPL 2025 Final: Royal Challengers Bengaluru vs Punjab Kings",
+  "date": "2025-06-03",
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "result": "Royal Challengers Bengaluru won by 6 runs",
+  "player_of_match": "Krunal Pandya",
+  "innings": [
+    {
+      "team": "Royal Challengers Bengaluru",
+      "total": "190/9",
+      "overs": 20
+    },
+    {
+      "team": "Punjab Kings",
+      "total": "184/7",
+      "overs": 20
+    }
+  ],
+  "key_moments": [
+    {"over": 18.4, "description": "Shashank Singh hits Hazlewood for 6, 4, 6, 6 in the final over"},
+    {"over": 15.2, "description": "Krunal Pandya's crucial over turns momentum for RCB"},
+    {"over": 4.1, "description": "Punjab Kings strong powerplay start, 55/1"},
+    {"over": 20.0, "description": "RCB wins by 6 runs - first IPL title in 18 years"}
+  ]
+}
