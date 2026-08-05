@@ -1,122 +1,71 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import { useState, useEffect } from "react";
+import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
+import "./App.css";
+
+const API_BASE = "http://localhost:5000";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [match, setMatch] = useState(null);
+  const [hypeMoments, setHypeMoments] = useState([]);
+  const [recap, setRecap] = useState("");
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    async function fetchData() {
+      const [matchRes, hypeRes, recapRes] = await Promise.all([
+        fetch(`${API_BASE}/api/match`),
+        fetch(`${API_BASE}/api/hype-moments`),
+        fetch(`${API_BASE}/api/recap`),
+      ]);
+
+      const matchData = await matchRes.json();
+      const hypeData = await hypeRes.json();
+      const recapData = await recapRes.json();
+
+      setMatch(matchData);
+      setHypeMoments(hypeData);
+      setRecap(recapData.recap);
+      setLoading(false);
+    }
+
+    fetchData();
+  }, []);
+
+  if (loading) return <div className="loading">Loading MomentumAI...</div>;
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
+    <div className="app">
+      <header className="header">
+        <h1>MomentumAI</h1>
+        <p className="tagline">Sports x Social Sentiment Analytics</p>
+      </header>
+
+      <section className="match-card">
+        <h2>{match.title}</h2>
+        <p>{match.venue} — {match.date}</p>
+        <p className="result">{match.result}</p>
+        <p>Player of the Match: <strong>{match.player_of_match}</strong></p>
       </section>
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
+      <section className="chart-section">
+        <h3>Hype Moments Timeline</h3>
+        <ResponsiveContainer width="100%" height={300}>
+          <LineChart data={hypeMoments}>
+            <CartesianGrid strokeDasharray="3 3" />
+            <XAxis dataKey="over" label={{ value: "Over", position: "insideBottom", offset: -5 }} />
+            <YAxis domain={[0, 1]} label={{ value: "Hype Score", angle: -90, position: "insideLeft" }} />
+            <Tooltip />
+            <Line type="monotone" dataKey="hype_score" stroke="#e63946" strokeWidth={3} dot={{ r: 6 }} />
+          </LineChart>
+        </ResponsiveContainer>
       </section>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+      <section className="recap-card">
+        <h3>AI-Generated Recap</h3>
+        <p>{recap}</p>
+      </section>
+    </div>
+  );
 }
 
-export default App
+export default App;
