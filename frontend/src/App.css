@@ -168,3 +168,101 @@ body {
     padding: 40px 16px 60px;
   }
 }
+/* ---- Nav link ---- */
+.nav-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #F4C430;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(244, 196, 48, 0.3);
+  position: relative;
+  z-index: 1;
+}
+
+.nav-link:hover {
+  border-bottom-color: #F4C430;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 24px;
+  color: #F4C430;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+/* ---- How It Works steps ---- */
+.step {
+  margin-bottom: 24px;
+  padding-left: 16px;
+  border-left: 2px solid rgba(244, 196, 48, 0.3);
+}
+
+.step-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  color: #F4C430;
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
+}
+
+.step p {
+  color: #C9CDD9;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* ---- Comments feed ---- */
+.comments-feed {
+  max-height: 400px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-right: 8px;
+}
+
+.comment-item {
+  background: #0F1526;
+  border: 1px solid rgba(244, 196, 48, 0.1);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.emotion-badge {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0B1220;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-right: 10px;
+}
+
+.comment-over {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: #8B93A7;
+}
+
+.comment-text {
+  margin-top: 8px;
+  color: #D5D8E0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.comments-feed::-webkit-scrollbar {
+  width: 6px;
+}
+
+.comments-feed::-webkit-scrollbar-thumb {
+  background: rgba(244, 196, 48, 0.3);
+  border-radius: 10px;
+}

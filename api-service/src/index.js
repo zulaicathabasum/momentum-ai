@@ -6,9 +6,8 @@ const path = require("path");
 const app = express();
 const PORT = 5000;
 
-app.use(cors()); // allow requests from our React frontend later
+app.use(cors());
 
-// Helper: read a JSON file from the data-service folder
 function readDataFile(filename) {
   const filePath = path.join(__dirname, "..", "..", "data-service", "data", filename);
   const raw = fs.readFileSync(filePath, "utf-8");
@@ -22,12 +21,18 @@ app.get("/api/match", (req, res) => {
 });
 
 // Endpoint 2: hype moments
-// Endpoint: all analyzed comments (for the comments feed + emotion chart)
+app.get("/api/hype-moments", (req, res) => {
+  const data = readDataFile("hype_moments.json");
+  res.json(data);
+});
+
+// Endpoint 3: all analyzed comments
 app.get("/api/comments", (req, res) => {
   const data = readDataFile("comments_analyzed.json");
   res.json(data);
 });
-// Endpoint 3: AI recap (this one is plain text, not JSON, so read it differently)
+
+// Endpoint 4: AI recap
 app.get("/api/recap", (req, res) => {
   const filePath = path.join(__dirname, "..", "..", "data-service", "data", "recap.txt");
   const recap = fs.readFileSync(filePath, "utf-8");
