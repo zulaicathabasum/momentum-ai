@@ -22,11 +22,11 @@ app.get("/api/match", (req, res) => {
 });
 
 // Endpoint 2: hype moments
-app.get("/api/hype-moments", (req, res) => {
-  const data = readDataFile("hype_moments.json");
+// Endpoint: all analyzed comments (for the comments feed + emotion chart)
+app.get("/api/comments", (req, res) => {
+  const data = readDataFile("comments_analyzed.json");
   res.json(data);
 });
-
 // Endpoint 3: AI recap (this one is plain text, not JSON, so read it differently)
 app.get("/api/recap", (req, res) => {
   const filePath = path.join(__dirname, "..", "..", "data-service", "data", "recap.txt");

@@ -62,7 +62,13 @@ function App() {
 
       <section className="recap-card">
         <h3>AI-Generated Recap</h3>
-        <p>{recap}</p>
+        {recap.split("**").map((part, i) =>
+          i % 2 === 1 ? (
+            <p key={i} className="recap-headline">{part}</p>
+          ) : (
+            part.trim() && <p key={i}>{part.trim()}</p>
+          )
+        )}
       </section>
     </div>
   );
