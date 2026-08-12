@@ -160,14 +160,6 @@ body {
   letter-spacing: 0.05em;
 }
 
-@media (max-width: 600px) {
-  .header h1 {
-    font-size: 3rem;
-  }
-  .app {
-    padding: 40px 16px 60px;
-  }
-}
 /* ---- Nav link ---- */
 .nav-link {
   display: inline-block;
@@ -225,6 +217,11 @@ body {
   padding-right: 8px;
 }
 
+.comments-feed-full {
+  max-height: none;
+  overflow-y: visible;
+}
+
 .comment-item {
   background: #0F1526;
   border: 1px solid rgba(244, 196, 48, 0.1);
@@ -265,4 +262,293 @@ body {
 .comments-feed::-webkit-scrollbar-thumb {
   background: rgba(244, 196, 48, 0.3);
   border-radius: 10px;
+}
+
+/* ---- View comments link ---- */
+.view-comments-link {
+  display: block;
+  text-align: center;
+  background: #141B2E;
+  border: 1px solid rgba(244, 196, 48, 0.2);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 32px;
+  color: #F4C430;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+.view-comments-link:hover {
+  border-color: rgba(244, 196, 48, 0.5);
+}
+
+/* =========================================
+   MATCHES LIST — Cricket Scorecard Theme
+   ========================================= */
+
+.matches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.match-list-item {
+  display: block;
+  position: relative;
+  background:
+    radial-gradient(ellipse at top right, rgba(46, 125, 50, 0.08) 0%, transparent 60%),
+    #141B2E;
+  border: 1px solid rgba(244, 196, 48, 0.15);
+  border-radius: 10px;
+  padding: 24px 28px 24px 40px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s, transform 0.15s;
+  overflow: hidden;
+}
+
+/* Stitched seam down the left edge, like a cricket ball's seam */
+.match-list-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 10px;
+  background: #C41E3A;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 6px,
+    rgba(255, 255, 255, 0.55) 6px,
+    rgba(255, 255, 255, 0.55) 8px
+  );
+}
+
+.match-list-item:hover {
+  border-color: rgba(244, 196, 48, 0.5);
+  transform: translateY(-2px) translateX(2px);
+}
+
+.match-list-format {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0B1220;
+  background: #F4C430;
+  padding: 3px 12px 3px 10px;
+  border-radius: 3px 3px 3px 0;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* small cricket ball icon inside the badge */
+.match-list-format::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #C41E3A;
+  box-shadow: inset -1px -1px 0 rgba(0,0,0,0.3);
+}
+
+.match-list-item h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.55rem;
+  letter-spacing: 0.02em;
+  color: #EDEEF0;
+  margin-bottom: 10px;
+  line-height: 1.15;
+}
+
+.match-list-date {
+  font-family: 'JetBrains Mono', monospace;
+  color: #6E7A94;
+  font-size: 0.78rem;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.match-list-result {
+  font-family: 'JetBrains Mono', monospace;
+  color: #7FD858;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(244, 196, 48, 0.2);
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 3rem;
+  }
+  .app {
+    padding: 40px 16px 60px;
+  }
+}
+/* =========================================
+   HOME PAGE — Full-Page Bat Hits Ball Animation
+   Ball flies RIGHT -> LEFT
+   ========================================= */
+
+.home-page {
+  position: relative;
+}
+
+.floodlight-glow {
+  position: fixed;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 500px;
+  z-index: -2;
+  background: radial-gradient(ellipse at center, rgba(244, 196, 48, 0.14) 0%, transparent 65%);
+  animation: pulseGlow 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.7; transform: translateX(-50%) scale(1); }
+  50% { opacity: 1; transform: translateX(-50%) scale(1.08); }
+}
+
+/* Full viewport, fixed behind all content */
+.bat-hit-scene {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* ---- Bat (positioned on the right side) ---- */
+.cricket-bat {
+  position: absolute;
+  right: 8vw;
+  bottom: 30vh;
+  width: 26px;
+  height: 170px;
+  transform-origin: bottom center;
+  animation: batSwing 4.5s cubic-bezier(0.6, 0, 0.4, 1) infinite;
+}
+
+.bat-blade {
+  width: 30px;
+  height: 118px;
+  background: linear-gradient(to bottom, #D9A55C, #B87F3C);
+  border-radius: 10px 10px 5px 5px;
+  border: 1px solid #8A5A26;
+}
+
+.bat-handle {
+  width: 14px;
+  height: 52px;
+  margin: 0 auto;
+  background: repeating-linear-gradient(
+    to bottom,
+    #3A2A1A 0px, #3A2A1A 5px,
+    #2A1D10 5px, #2A1D10 10px
+  );
+  border-radius: 0 0 6px 6px;
+}
+
+@keyframes batSwing {
+  0%   { transform: rotate(65deg); }
+  8%   { transform: rotate(65deg); }
+  18%  { transform: rotate(-20deg); }
+  22%  { transform: rotate(-15deg); }
+  100% { transform: rotate(65deg); }
+}
+
+/* ---- Ball: flies from right (near bat) to off-screen left ---- */
+.cricket-ball-hit {
+  position: absolute;
+  right: 12vw;
+  bottom: calc(30vh + 90px);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #C41E3A;
+  box-shadow: inset -3px -3px 0 rgba(0,0,0,0.35), 0 0 20px rgba(196, 30, 58, 0.6);
+  animation: ballHit 4.5s cubic-bezier(0.2, 0.8, 0.3, 1) infinite;
+}
+
+.cricket-ball-hit::before,
+.cricket-ball-hit::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background: rgba(255,255,255,0.6);
+}
+.cricket-ball-hit::before { transform: translate(-50%, -50%) rotate(45deg); }
+.cricket-ball-hit::after  { transform: translate(-50%, -50%) rotate(-45deg); }
+
+/* Trail extends to the RIGHT of the ball, since it travels leftward */
+.ball-trail {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 0px;
+  height: 5px;
+  background: linear-gradient(to right, rgba(244,196,48,0.75), transparent);
+  transform: translateY(-50%);
+  border-radius: 3px;
+  animation: trailGrow 4.5s cubic-bezier(0.2, 0.8, 0.3, 1) infinite;
+}
+
+@keyframes ballHit {
+  0%   { right: 12vw; bottom: calc(30vh + 90px); transform: rotate(0deg); opacity: 1; }
+  20%  { right: 12vw; bottom: calc(30vh + 90px); transform: rotate(0deg); opacity: 1; }
+  22%  { right: 13vw; bottom: calc(30vh + 95px); transform: rotate(-10deg); }
+  55%  { right: 55vw; bottom: calc(30vh + 180px); transform: rotate(-320deg); opacity: 1; }
+  75%  { right: 105vw; bottom: calc(30vh + 140px); transform: rotate(-540deg); opacity: 0; }
+  100% { right: 12vw; bottom: calc(30vh + 90px); transform: rotate(0deg); opacity: 0; }
+}
+
+@keyframes trailGrow {
+  0%, 21%   { width: 0px; opacity: 0; }
+  30%       { width: 70px; opacity: 1; }
+  60%       { width: 160px; opacity: 0.8; }
+  76%, 100% { width: 0px; opacity: 0; }
+}
+
+.crack-text {
+  position: absolute;
+  right: 16vw;
+  bottom: calc(30vh + 160px);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.4rem;
+  color: #F4C430;
+  letter-spacing: 0.05em;
+  opacity: 0;
+  transform: scale(0.5) rotate(-8deg);
+  animation: crackPop 4.5s cubic-bezier(0.2, 0.8, 0.3, 1) infinite;
+  text-shadow: 0 0 20px rgba(244, 196, 48, 0.7);
+}
+
+@keyframes crackPop {
+  0%, 20%  { opacity: 0; transform: scale(0.5) rotate(-8deg); }
+  25%      { opacity: 1; transform: scale(1.2) rotate(-8deg); }
+  35%      { opacity: 1; transform: scale(1) rotate(-8deg); }
+  50%      { opacity: 0; transform: scale(1) rotate(-8deg); }
+  100%     { opacity: 0; }
+}
+
+@media (max-width: 600px) {
+  .cricket-bat { right: 4vw; width: 18px; height: 120px; }
+  .bat-blade { width: 22px; height: 82px; }
+  .cricket-ball-hit { right: 8vw; width: 22px; height: 22px; }
+  .crack-text { font-size: 1.6rem; right: 10vw; }
 }
