@@ -8,35 +8,38 @@ const PORT = 5000;
 
 app.use(cors());
 
-function readDataFile(filename) {
-  const filePath = path.join(__dirname, "..", "..", "data-service", "data", filename);
+const DATA_ROOT = path.join(__dirname, "..", "..", "data-service", "data");
+
+function readDataFile(filePath) {
   const raw = fs.readFileSync(filePath, "utf-8");
   return JSON.parse(raw);
 }
 
-// Endpoint 1: match facts
-app.get("/api/match", (req, res) => {
-  const data = readDataFile("match_data.json");
+// Endpoint: list all matches (for the home page)
+app.get("/api/matches", (req, res) => {
+  const data = readDataFile(path.join(DATA_ROOT, "matches_index.json"));
   res.json(data);
 });
 
-// Endpoint 2: hype moments
-app.get("/api/hype-moments", (req, res) => {
-  const data = readDataFile("hype_moments.json");
-  res.json(data);
-});
+// Endpoint: get everything for one specific match
+app.get("/api/matches/:id", (req, res) => {
+  const matchId = req.params.id;
+  const matchFolder = path.join(DATA_ROOT, "matches", matchId);
 
-// Endpoint 3: all analyzed comments
-app.get("/api/comments", (req, res) => {
-  const data = readDataFile("comments_analyzed.json");
-  res.json(data);
-});
+  if (!fs.existsSync(matchFolder)) {
+    return res.status(404).json({ error: "Match not found" });
+  }
 
-// Endpoint 4: AI recap
-app.get("/api/recap", (req, res) => {
-  const filePath = path.join(__dirname, "..", "..", "data-service", "data", "recap.txt");
-  const recap = fs.readFileSync(filePath, "utf-8");
-  res.json({ recap });
+  try {
+    const match = readDataFile(path.join(matchFolder, "match_data.json"));
+    const hypeMoments = readDataFile(path.join(matchFolder, "hype_moments.json"));
+    const comments = readDataFile(path.join(matchFolder, "comments_analyzed.json"));
+    const recap = fs.readFileSync(path.join(matchFolder, "recap.txt"), "utf-8");
+
+    res.json({ match, hypeMoments, comments, recap });
+  } catch (err) {
+    res.status(500).json({ error: "Failed to load match data", details: err.message });
+  }
 });
 
 app.listen(PORT, () => {
