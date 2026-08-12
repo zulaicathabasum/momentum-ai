@@ -1,12 +1,26 @@
 import os
 import sys
 import json
+import time
 import google.generativeai as genai
 from dotenv import load_dotenv
 
 load_dotenv()
 genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
-model = genai.GenerativeModel("gemini-flash-latest")
+model = genai.GenerativeModel("gemini-3.5-flash-lite")
+
+def call_gemini_with_retry(prompt, max_retries=5, wait_seconds=15):
+    for attempt in range(max_retries):
+        try:
+            response = model.generate_content(prompt)
+            return response.text.strip()
+        except Exception as e:
+            if "429" in str(e) or "ResourceExhausted" in str(e):
+                print(f"Rate limit hit, waiting {wait_seconds}s before retry ({attempt+1}/{max_retries})...")
+                time.sleep(wait_seconds)
+            else:
+                raise
+    raise Exception("Max retries exceeded due to rate limiting.")
 
 def load_json(filepath):
     with open(filepath, "r") as f:
@@ -42,8 +56,7 @@ def generate_recap(match_id):
     hype_moments = load_json(f"{folder}/hype_moments.json")
 
     prompt = build_prompt(match_data, hype_moments)
-    response = model.generate_content(prompt)
-    recap = response.text.strip()
+    recap = call_gemini_with_retry(prompt)
 
     output_file = f"{folder}/recap.txt"
     with open(output_file, "w", encoding="utf-8") as f:
