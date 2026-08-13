@@ -1,0 +1,58 @@
+[
+  {
+    "over": 5,
+    "text": "SHAHEEN YOU BEAUTY!! 🔥🔥🔥 Rohit and Kohli gone cheaply, Pakistan on top!",
+    "timestamp": "2023-09-02T19:0:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 5,
+    "text": "I'm literally crying right now. Both legends back in the hut so early. 😭💔",
+    "timestamp": "2023-09-02T19:3:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 15,
+    "text": "Kishan and Pandya showing real character! Great fightback from India after the early collapse.",
+    "timestamp": "2023-09-02T19:6:00",
+    "sentiment_score": 0.8,
+    "emotion": "happy"
+  },
+  {
+    "over": 15,
+    "text": "Need to break this partnership NOW! They are taking the game away from us. 😰",
+    "timestamp": "2023-09-02T19:9:00",
+    "sentiment_score": -0.6,
+    "emotion": "angry"
+  },
+  {
+    "over": 38,
+    "text": "Well played Hardik! Class knock under immense pressure. Take a bow! 👏🇮🇳",
+    "timestamp": "2023-09-02T19:12:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 38,
+    "text": "We let them off the hook big time in the middle overs. Unforgivable fielding.",
+    "timestamp": "2023-09-02T19:15:00",
+    "sentiment_score": -0.7,
+    "emotion": "angry"
+  },
+  {
+    "over": 48,
+    "text": "Rauf and Afridi masterclass at the death! 266 is definitely chaseable! 🇵🇰💥",
+    "timestamp": "2023-09-02T19:18:00",
+    "sentiment_score": 0.8,
+    "emotion": "excited"
+  },
+  {
+    "over": 48,
+    "text": "All out for 266... completely bottled it at the end again. Pathetic tail-end collapse.",
+    "timestamp": "2023-09-02T19:21:00",
+    "sentiment_score": -0.9,
+    "emotion": "angry"
+  }
+]

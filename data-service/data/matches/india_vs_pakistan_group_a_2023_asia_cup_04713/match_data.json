@@ -1,0 +1,38 @@
+{
+  "title": "India vs Pakistan, Group A - 2023 Asia Cup",
+  "date": "2023-09-02",
+  "venue": "Pallekele International Cricket Stadium, Kandy",
+  "result": "Match abandoned due to rain",
+  "player_of_match": "None",
+  "innings": [
+    {
+      "team": "India",
+      "total": "266",
+      "overs": 48.5
+    },
+    {
+      "team": "Pakistan",
+      "total": "0/0",
+      "overs": 0
+    }
+  ],
+  "key_moments": [
+    {
+      "over": 5,
+      "description": "Shaheen Afridi bowls a brilliant spell, dismissing Rohit Sharma and Virat Kohli cheaply."
+    },
+    {
+      "over": 15,
+      "description": "Ishan Kishan and Hardik Pandya begin a massive recovery partnership for India."
+    },
+    {
+      "over": 38,
+      "description": "Hardik Pandya reaches his half-century, solidifying India's innings in the middle overs."
+    },
+    {
+      "over": 48,
+      "description": "Haris Rauf and Shaheen Afridi clean up the tail, restricting India to 266 all out."
+    }
+  ],
+  "match_id": "india_vs_pakistan_group_a_2023_asia_cup_04713"
+}

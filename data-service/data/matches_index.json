@@ -22,5 +22,13 @@
     "format": "T20 World Cup",
     "result": "India won by 7 runs",
     "source": "curated"
+  },
+  {
+    "id": "india_vs_pakistan_group_a_2023_asia_cup_04713",
+    "title": "India vs Pakistan, Group A - 2023 Asia Cup",
+    "date": "2023-09-02",
+    "format": "AI Generated",
+    "result": "Match abandoned due to rain",
+    "source": "ai_generated"
   }
 ]
