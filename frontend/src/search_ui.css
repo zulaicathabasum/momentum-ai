@@ -1,0 +1,126 @@
+/* ---- Search bar ---- */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.search-bar input {
+  flex: 1;
+  background: #141B2E;
+  border: 1px solid rgba(244, 196, 48, 0.25);
+  border-radius: 8px;
+  padding: 14px 16px;
+  color: #EDEEF0;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-bar input::placeholder {
+  color: #6E7A94;
+}
+
+.search-bar input:focus {
+  border-color: #F4C430;
+}
+
+.search-bar button {
+  background: #F4C430;
+  color: #0B1220;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 22px;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s;
+  white-space: nowrap;
+}
+
+.search-bar button:hover {
+  background: #FFD54A;
+  transform: translateY(-1px);
+}
+
+.search-hint {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: #6E7A94;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.search-error {
+  color: #E63946;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-bottom: 16px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ---- AI Generated badge variant ---- */
+.format-ai {
+  background: #9C6ADE !important;
+}
+
+.format-ai::before {
+  background: #F4C430 !important;
+}
+
+/* ---- Generating (loading) screen ---- */
+.generating-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  text-align: center;
+}
+
+.generating-ball {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #C41E3A;
+  box-shadow: inset -4px -4px 0 rgba(0,0,0,0.35), 0 0 30px rgba(196, 30, 58, 0.5);
+  margin-bottom: 28px;
+  animation: spinBounce 1.2s ease-in-out infinite;
+  position: relative;
+}
+
+.generating-ball::before,
+.generating-ball::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background: rgba(255,255,255,0.6);
+}
+.generating-ball::before { transform: translate(-50%, -50%) rotate(45deg); }
+.generating-ball::after  { transform: translate(-50%, -50%) rotate(-45deg); }
+
+@keyframes spinBounce {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(180deg); }
+}
+
+.generating-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  color: #F4C430;
+  letter-spacing: 0.02em;
+  margin-bottom: 10px;
+}
+
+.generating-subtext {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  color: #8B93A7;
+}
