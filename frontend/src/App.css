@@ -678,3 +678,200 @@ body {
   font-size: 0.8rem;
   color: #8B93A7;
 }
+/* =========================================
+   CROSS-PAGE CRICKET THEME POLISH
+   ========================================= */
+
+/* Match card gets a seam-stitch top border, like a scorecard header */
+.match-card {
+  position: relative;
+  border-top: none;
+}
+
+.match-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: #C41E3A;
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0px, transparent 6px,
+    rgba(255,255,255,0.55) 6px, rgba(255,255,255,0.55) 8px
+  );
+  border-radius: 12px 12px 0 0;
+}
+
+/* Chart sections get a small ball-bullet accent next to their heading */
+.chart-section h3::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #C41E3A;
+  box-shadow: inset -1px -1px 0 rgba(0,0,0,0.3);
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* Comment items get a thin seam-red left edge instead of plain border */
+.comment-item {
+  position: relative;
+  border-left: none;
+  padding-left: 20px;
+}
+
+.comment-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: rgba(196, 30, 58, 0.5);
+  border-radius: 2px;
+}
+
+/* How It Works steps get a ball-bullet instead of plain line */
+.step {
+  position: relative;
+  border-left: none;
+  padding-left: 22px;
+}
+
+.step::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #F4C430;
+  box-shadow: inset -1px -1px 0 rgba(0,0,0,0.25);
+}
+
+/* Recap card: swap the plain gold border for a seam-stitch left edge */
+.recap-card {
+  border-left: none;
+  position: relative;
+  padding-left: 48px;
+}
+
+.recap-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  background: #C41E3A;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px, transparent 6px,
+    rgba(255,255,255,0.5) 6px, rgba(255,255,255,0.5) 8px
+  );
+  border-radius: 8px 0 0 8px;
+}
+
+/* =========================================
+   CROSS-PAGE CRICKET THEME POLISH
+   ========================================= */
+
+/* Match card gets a seam-stitch top border, like a scorecard header */
+.match-card {
+  position: relative;
+  border-top: none;
+}
+
+.match-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: #C41E3A;
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0px, transparent 6px,
+    rgba(255,255,255,0.55) 6px, rgba(255,255,255,0.55) 8px
+  );
+  border-radius: 12px 12px 0 0;
+}
+
+/* Chart sections get a small ball-bullet accent next to their heading */
+.chart-section h3::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #C41E3A;
+  box-shadow: inset -1px -1px 0 rgba(0,0,0,0.3);
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* Comment items get a thin seam-red left edge instead of plain border */
+.comment-item {
+  position: relative;
+  border-left: none;
+  padding-left: 20px;
+}
+
+.comment-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: rgba(196, 30, 58, 0.5);
+  border-radius: 2px;
+}
+
+/* How It Works steps get a ball-bullet instead of plain line */
+.step {
+  position: relative;
+  border-left: none;
+  padding-left: 22px;
+}
+
+.step::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #F4C430;
+  box-shadow: inset -1px -1px 0 rgba(0,0,0,0.25);
+}
+
+/* Recap card: swap the plain gold border for a seam-stitch left edge */
+.recap-card {
+  border-left: none;
+  position: relative;
+  padding-left: 48px;
+}
+
+.recap-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  background: #C41E3A;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px, transparent 6px,
+    rgba(255,255,255,0.5) 6px, rgba(255,255,255,0.5) 8px
+  );
+  border-radius: 8px 0 0 8px;
+}
