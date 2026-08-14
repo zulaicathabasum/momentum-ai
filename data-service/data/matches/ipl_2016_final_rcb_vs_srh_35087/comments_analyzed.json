@@ -1,0 +1,58 @@
+[
+  {
+    "over": 10,
+    "text": "112 for 0 at the halfway mark! This chase is a absolute cakewalk for Kohli and Gayle. RCB is finally winning it! 🔥",
+    "timestamp": "2016-05-29T19:0:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 10,
+    "text": "Gayle and Kohli are destroying us. There's literally no way back from this onslaught. 😭💔",
+    "timestamp": "2016-05-29T19:3:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 13,
+    "text": "BEN CUTTING YOU BEAUTY! Gayle is gone! There's still a tiny glimmer of hope! 🦅🧡",
+    "timestamp": "2016-05-29T19:6:00",
+    "sentiment_score": 0.8,
+    "emotion": "excited"
+  },
+  {
+    "over": 13,
+    "text": "No way, Gayle out right when we needed him to stay. Here comes the trademark RCB middle-order choke. 🤡",
+    "timestamp": "2016-05-29T19:9:00",
+    "sentiment_score": -0.8,
+    "emotion": "angry"
+  },
+  {
+    "over": 14,
+    "text": "BIPUL SHARMA! KOHLI IS GONE! I repeat, KING KOHLI IS GONE! UNBELIEVABLE! 😱🔥",
+    "timestamp": "2016-05-29T19:12:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 14,
+    "text": "I am actually crying. Virat played so well all season just to get out now. Heartbroken. 💔🏏",
+    "timestamp": "2016-05-29T19:15:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 20,
+    "text": "BEN CUTTING TAKE A BOW! SRH ARE THE CHAMPIONS! WHAT A DEFENCE! 🧡🏆🍾",
+    "timestamp": "2016-05-29T19:18:00",
+    "sentiment_score": 1,
+    "emotion": "excited"
+  },
+  {
+    "over": 20,
+    "text": "16 runs to win in the final over and we bottled it again. Another year, another heartbreak. I hate this. 😭💔",
+    "timestamp": "2016-05-29T19:21:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  }
+]

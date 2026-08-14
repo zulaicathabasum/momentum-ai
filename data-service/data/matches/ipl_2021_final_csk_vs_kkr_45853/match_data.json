@@ -1,0 +1,42 @@
+{
+  "title": "IPL 2021 Final: CSK vs KKR",
+  "date": "2021-10-15",
+  "venue": "Dubai International Cricket Stadium, Dubai",
+  "result": "Chennai Super Kings won by 27 runs",
+  "player_of_match": "Faf du Plessis",
+  "innings": [
+    {
+      "team": "Chennai Super Kings",
+      "total": "192/3",
+      "overs": 20
+    },
+    {
+      "team": "Kolkata Knight Riders",
+      "total": "165/9",
+      "overs": 20
+    }
+  ],
+  "key_moments": [
+    {
+      "over": 10,
+      "description": "CSK reach 80/0 at the halfway mark with Faf du Plessis and Ruturaj Gaikwad laying a solid foundation."
+    },
+    {
+      "over": 14,
+      "description": "Sunil Narine breaks the opening partnership by dismissing Ruturaj Gaikwad for 32."
+    },
+    {
+      "over": 20,
+      "description": "Faf du Plessis scores 86 off 59 balls, getting dismissed off the very last ball of the innings to help CSK post 192."
+    },
+    {
+      "over": 10,
+      "description": "KKR openers Venkatesh Iyer and Shubman Gill reach 88/0, keeping the chase very much alive."
+    },
+    {
+      "over": 14,
+      "description": "Shardul Thakur and Shardul's bowling triggers a massive KKR collapse, removing key batsmen as the run rate climbs."
+    }
+  ],
+  "match_id": "ipl_2021_final_csk_vs_kkr_45853"
+}

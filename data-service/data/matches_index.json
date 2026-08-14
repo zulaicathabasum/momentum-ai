@@ -30,5 +30,29 @@
     "format": "AI Generated",
     "result": "Match abandoned due to rain",
     "source": "ai_generated"
+  },
+  {
+    "id": "ipl_2023_final_chennai_super_kings_vs_gujarat_titans_47558",
+    "title": "IPL 2023 Final: Chennai Super Kings vs Gujarat Titans",
+    "date": "2023-05-29",
+    "format": "AI Generated",
+    "result": "Chennai Super Kings won by 5 wickets (DLS method)",
+    "source": "ai_generated"
+  },
+  {
+    "id": "ipl_2016_final_rcb_vs_srh_35087",
+    "title": "IPL 2016 Final: RCB vs SRH",
+    "date": "2016-05-29",
+    "format": "AI Generated",
+    "result": "Sunrisers Hyderabad won by 8 runs",
+    "source": "ai_generated"
+  },
+  {
+    "id": "ipl_2021_final_csk_vs_kkr_45853",
+    "title": "IPL 2021 Final: CSK vs KKR",
+    "date": "2021-10-15",
+    "format": "AI Generated",
+    "result": "Chennai Super Kings won by 27 runs",
+    "source": "ai_generated"
   }
 ]

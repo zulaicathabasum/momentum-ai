@@ -92,7 +92,11 @@ function Home() {
       <header className="header">
         <h1>MomentumAI</h1>
         <p className="tagline">Sports x Social Sentiment Analytics</p>
-        <Link to="/how-it-works" className="nav-link">How does this work? →</Link>
+        <div className="header-nav">
+          <Link to="/leaderboard" className="nav-link">Leaderboard</Link>
+          <Link to="/compare" className="nav-link">Compare</Link>
+          <Link to="/how-it-works" className="nav-link">How does this work? →</Link>
+        </div>
       </header>
 
       <form className="search-bar" onSubmit={handleGenerate}>

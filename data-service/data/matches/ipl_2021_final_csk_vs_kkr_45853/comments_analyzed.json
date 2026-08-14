@@ -1,0 +1,72 @@
+[
+  {
+    "over": 10,
+    "text": "Ruturaj and Faf are masterclassing this powerplay! Absolute clinic from CSK openers. 🔥",
+    "timestamp": "2021-10-15T19:0:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 10,
+    "text": "80/0 at the halfway mark... KKR bowlers have no answers right now. Worried. 📉",
+    "timestamp": "2021-10-15T19:3:00",
+    "sentiment_score": -0.6,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 14,
+    "text": "FINALLY! Narine gets the breakthrough. We needed that so badly, come on KKR! 💜",
+    "timestamp": "2021-10-15T19:6:00",
+    "sentiment_score": 0.8,
+    "emotion": "excited"
+  },
+  {
+    "over": 14,
+    "text": "Ah, Ruturaj gone for 32 just as he was accelerating. Hope it doesn't stall us.",
+    "timestamp": "2021-10-15T19:9:00",
+    "sentiment_score": -0.2,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 20,
+    "text": "TAKE A BOW FAF DU PLESSIS! 86 off 59, what an absolute legend! 💛🦁",
+    "timestamp": "2021-10-15T19:12:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 20,
+    "text": "Out on the very last ball, but 192 is a massive target. Game on!",
+    "timestamp": "2021-10-15T19:15:00",
+    "sentiment_score": 0.6,
+    "emotion": "excited"
+  },
+  {
+    "over": 10,
+    "text": "88/0?! Venkatesh and Gill are actually doing this! Believe! 🏆🔥",
+    "timestamp": "2021-10-15T19:18:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 10,
+    "text": "This opening partnership is destroying us. Where is the magic wicket?? 😰",
+    "timestamp": "2021-10-15T19:21:00",
+    "sentiment_score": -0.8,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 14,
+    "text": "LORD SHARDUL! He strikes again! The collapse has officially begun, whistle podu! 💛",
+    "timestamp": "2021-10-15T19:24:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 14,
+    "text": "From 88/0 to this... I can't watch. Typical KKR middle-order choke. Heartbroken. 💔",
+    "timestamp": "2021-10-15T19:27:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  }
+]

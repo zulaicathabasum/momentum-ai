@@ -93,7 +93,52 @@ app.get("/api/matches/:id", (req, res) => {
   }
 });
 
-// ---------- New: AI Match Generation ----------
+// ---------- New: Leaderboard ----------
+
+app.get("/api/leaderboard", (req, res) => {
+  try {
+    const index = readDataFile(path.join(DATA_ROOT, "matches_index.json"));
+
+    const leaderboard = index.map((m) => {
+      const matchFolder = path.join(DATA_ROOT, "matches", m.id);
+      let peakHype = 0;
+      let topMoment = null;
+      let totalComments = 0;
+
+      try {
+        const hypeMoments = readDataFile(path.join(matchFolder, "hype_moments.json"));
+        for (const hm of hypeMoments) {
+          totalComments += hm.comment_count;
+          if (hm.hype_score > peakHype) {
+            peakHype = hm.hype_score;
+            topMoment = hm.sample_comments[0];
+          }
+        }
+      } catch (e) {
+        // if a match is missing hype data, just skip scoring it
+      }
+
+      return {
+        id: m.id,
+        title: m.title,
+        format: m.format,
+        date: m.date,
+        result: m.result,
+        source: m.source,
+        peakHype,
+        topMoment,
+        totalComments,
+      };
+    });
+
+    leaderboard.sort((a, b) => b.peakHype - a.peakHype);
+    res.json(leaderboard);
+  } catch (err) {
+    res.status(500).json({ error: "Failed to build leaderboard", details: err.message });
+  }
+});
+
+// ---------- AI Match Generation ----------
 
 app.post("/api/generate", async (req, res) => {
   const { query } = req.body;
