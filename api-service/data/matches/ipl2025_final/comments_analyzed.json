@@ -1,0 +1,100 @@
+[
+  {
+    "timestamp": "2025-06-03T19:35:00",
+    "over": 4.1,
+    "text": "PBKS off to a flyer! 55/1 in the powerplay, this could be a big total",
+    "sentiment_score": 0.8,
+    "emotion": "excited"
+  },
+  {
+    "timestamp": "2025-06-03T19:36:10",
+    "over": 4.3,
+    "text": "Bowling is all over the place today, someone give RCB a plan",
+    "sentiment_score": -0.6,
+    "emotion": "angry"
+  },
+  {
+    "timestamp": "2025-06-03T20:10:00",
+    "over": 15.2,
+    "text": "KRUNAL PANDYA WHAT AN OVER omg this has completely flipped the game",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "timestamp": "2025-06-03T20:10:45",
+    "over": 15.3,
+    "text": "did not expect that from krunal at all, momentum totally shifted",
+    "sentiment_score": -0.5,
+    "emotion": "shocked"
+  },
+  {
+    "timestamp": "2025-06-03T20:11:30",
+    "over": 15.4,
+    "text": "RCB fans breathing again after that over lol",
+    "sentiment_score": 0.5,
+    "emotion": "happy"
+  },
+  {
+    "timestamp": "2025-06-03T20:45:00",
+    "over": 18.4,
+    "text": "SHASHANK SINGH IS INSANE 6 4 6 6 IN ONE OVER I CANT BREATHE",
+    "sentiment_score": 0.95,
+    "emotion": "excited"
+  },
+  {
+    "timestamp": "2025-06-03T20:45:20",
+    "over": 18.4,
+    "text": "this man shashank singh has ripped my heart out, unbelievable hitting",
+    "sentiment_score": -0.8,
+    "emotion": "heartbroken"
+  },
+  {
+    "timestamp": "2025-06-03T20:45:40",
+    "over": 18.4,
+    "text": "PBKS are BACK IN THIS. what an over by shashank, absolute carnage",
+    "sentiment_score": 0.85,
+    "emotion": "excited"
+  },
+  {
+    "timestamp": "2025-06-03T20:46:10",
+    "over": 18.5,
+    "text": "my hands are shaking watching this final over, cricket is so cruel",
+    "sentiment_score": -0.7,
+    "emotion": "heartbroken"
+  },
+  {
+    "timestamp": "2025-06-03T20:52:00",
+    "over": 20.0,
+    "text": "RCB WINS!!! 18 YEARS OF WAITING FINALLY OVER. KOHLI HAS HIS TITLE",
+    "sentiment_score": 0.95,
+    "emotion": "excited"
+  },
+  {
+    "timestamp": "2025-06-03T20:52:15",
+    "over": 20.0,
+    "text": "cant believe it, RCB are IPL champions after so many heartbreaks",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "timestamp": "2025-06-03T20:52:40",
+    "over": 20.0,
+    "text": "virat kohli crying on the field, this means everything to him and the fans",
+    "sentiment_score": -0.7,
+    "emotion": "heartbroken"
+  },
+  {
+    "timestamp": "2025-06-03T20:53:00",
+    "over": 20.0,
+    "text": "so gutted for punjab kings, shashank singh deserved a win with that innings",
+    "sentiment_score": -0.75,
+    "emotion": "heartbroken"
+  },
+  {
+    "timestamp": "2025-06-03T20:53:30",
+    "over": 20.0,
+    "text": "best IPL final in years honestly, what a rollercoaster of emotions",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  }
+]

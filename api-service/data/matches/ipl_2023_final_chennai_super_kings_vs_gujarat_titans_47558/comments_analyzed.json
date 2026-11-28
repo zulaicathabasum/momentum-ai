@@ -1,0 +1,58 @@
+[
+  {
+    "over": 20,
+    "text": "Sai Sudharsan is an absolute superstar! What a knock under pressure, 214 is massive! 🔥",
+    "timestamp": "2023-05-29T19:0:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 20,
+    "text": "Heartbroken for Sudharsan missing out on a well-deserved century, but what an innings! 💔",
+    "timestamp": "2023-05-29T19:3:00",
+    "sentiment_score": 0.5,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 0,
+    "text": "Rain again?! Not the IPL final ffs, hate this DLS math ruining a fair chase. 🌧️",
+    "timestamp": "2023-05-29T19:6:00",
+    "sentiment_score": -0.8,
+    "emotion": "angry"
+  },
+  {
+    "over": 0,
+    "text": "171 in 15 overs is actually gettable. CSK got lucky with the rain ngl. ⚡",
+    "timestamp": "2023-05-29T19:9:00",
+    "sentiment_score": -0.2,
+    "emotion": "angry"
+  },
+  {
+    "over": 13,
+    "text": "Mohit Sharma you beauty!! We are actually winning this, unbelievable comeback! 😭💪",
+    "timestamp": "2023-05-29T19:12:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 13,
+    "text": "It's slipping away. Mohit is good, but Dhoni's face in the dugout is scaring me. 😰",
+    "timestamp": "2023-05-29T19:15:00",
+    "sentiment_score": -0.6,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 15,
+    "text": "JADEJA YOU LEGEND!!!!! OH MY GOD I'M SCREAMING THALAAAAA 💛💛💛",
+    "timestamp": "2023-05-29T19:18:00",
+    "sentiment_score": 1,
+    "emotion": "excited"
+  },
+  {
+    "over": 15,
+    "text": "I am literally crying. Mohit missed his length by inches and it cost us the cup. 💔😭",
+    "timestamp": "2023-05-29T19:21:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  }
+]

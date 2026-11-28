@@ -9,8 +9,8 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-const PORT = 5000;
-const DATA_ROOT = path.join(__dirname, "..", "..", "data-service", "data");
+const PORT = process.env.PORT || 5000;
+const DATA_ROOT = path.join(__dirname, "..", "data");
 
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash-lite" });

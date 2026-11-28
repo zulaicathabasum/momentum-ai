@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:5000";
 
 const EMOTION_COLORS = {
   excited: "#F4C430",
@@ -43,7 +43,11 @@ function CommentsPage() {
         <h3>{comments.length} Fan Reactions</h3>
         <div className="comments-feed comments-feed-full">
           {comments.map((c, i) => (
-            <div key={i} className="comment-item">
+            <div
+              key={i}
+              className="comment-item"
+              style={{ "--emotion-color": EMOTION_COLORS[c.emotion] || "#8B93A7" }}
+            >
               <span className="emotion-badge" style={{ background: EMOTION_COLORS[c.emotion] || "#8B93A7" }}>
                 {c.emotion}
               </span>

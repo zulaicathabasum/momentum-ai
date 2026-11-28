@@ -1,0 +1,26 @@
+{
+  "match_id": "t20wc2024_final",
+  "title": "ICC T20 World Cup 2024 Final: India vs South Africa",
+  "date": "2024-06-29",
+  "venue": "Kensington Oval, Bridgetown, Barbados",
+  "result": "India won by 7 runs",
+  "player_of_match": "Virat Kohli",
+  "innings": [
+    {
+      "team": "India",
+      "total": "176/7",
+      "overs": 20
+    },
+    {
+      "team": "South Africa",
+      "total": "169/8",
+      "overs": 20
+    }
+  ],
+  "key_moments": [
+    {"over": 15.1, "description": "South Africa cruising, needing just 30 runs off 30 balls with six wickets in hand"},
+    {"over": 16.1, "description": "Hardik Pandya removes set batsman Heinrich Klaasen for 52, a massive breakthrough for India"},
+    {"over": 18.3, "description": "Suryakumar Yadav takes a stunning boundary-line catch to dismiss David Miller"},
+    {"over": 20.0, "description": "India win by 7 runs, ending an 11-year wait for an ICC trophy"}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "IPL 2016 Final: RCB vs SRH",
+  "date": "2016-05-29",
+  "venue": "M. Chinnaswamy Stadium, Bengaluru",
+  "result": "Sunrisers Hyderabad won by 8 runs",
+  "player_of_match": "Ben Cutting",
+  "innings": [
+    {
+      "team": "Sunrisers Hyderabad",
+      "total": "208/7",
+      "overs": 20
+    },
+    {
+      "team": "Royal Challengers Bengaluru",
+      "total": "200/7",
+      "overs": 20
+    }
+  ],
+  "key_moments": [
+    {
+      "over": 10,
+      "description": "Virat Kohli and Chris Gayle build a massive opening partnership, taking RCB to 112/0 at the halfway mark."
+    },
+    {
+      "over": 13,
+      "description": "Ben Cutting dismisses Chris Gayle for 76, breaking the dangerous partnership and shifting momentum."
+    },
+    {
+      "over": 14,
+      "description": "Bipul Sharma removes the prized wicket of RCB captain Virat Kohli for 54, dealing a massive blow to the chase."
+    },
+    {
+      "over": 20,
+      "description": "Ben Cutting defends 16 runs in the final over, sealing the championship for Sunrisers Hyderabad."
+    }
+  ],
+  "match_id": "ipl_2016_final_rcb_vs_srh_35087"
+}

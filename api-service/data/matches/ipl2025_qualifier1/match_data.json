@@ -1,0 +1,26 @@
+{
+  "match_id": "ipl2025_qualifier1",
+  "title": "IPL 2025 Qualifier 1: Royal Challengers Bengaluru vs Punjab Kings",
+  "date": "2025-05-29",
+  "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+  "result": "Royal Challengers Bengaluru won by 8 wickets",
+  "player_of_match": "Suyash Sharma",
+  "innings": [
+    {
+      "team": "Punjab Kings",
+      "total": "101 all out",
+      "overs": 18.3
+    },
+    {
+      "team": "Royal Challengers Bengaluru",
+      "total": "106/2",
+      "overs": 10
+    }
+  ],
+  "key_moments": [
+    {"over": 3.2, "description": "Suyash Sharma strikes twice in one over, PBKS top order collapsing"},
+    {"over": 8.4, "description": "PBKS slide to 70/7, innings falling apart completely"},
+    {"over": 18.3, "description": "Punjab Kings bowled out for just 101"},
+    {"over": 10.0, "description": "RCB chase down the target in only 10 overs, cruise into the Final"}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "IPL 2023 Final: Chennai Super Kings vs Gujarat Titans",
+  "date": "2023-05-29",
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "result": "Chennai Super Kings won by 5 wickets (DLS method)",
+  "player_of_match": "Devon Conway",
+  "innings": [
+    {
+      "team": "Gujarat Titans",
+      "total": "214/4",
+      "overs": 20
+    },
+    {
+      "team": "Chennai Super Kings",
+      "total": "171/5",
+      "overs": 15
+    }
+  ],
+  "key_moments": [
+    {
+      "over": 20,
+      "description": "Sai Sudharsan scores a brilliant 96 off 47 balls, taking GT to a massive total of 214/4."
+    },
+    {
+      "over": 0,
+      "description": "Rain interrupts play during the innings change, reducing CSK's target to 171 in 15 overs via DLS method."
+    },
+    {
+      "over": 13,
+      "description": "Mohit Sharma bowls a tight spell, picking up crucial wickets to bring GT back into the game."
+    },
+    {
+      "over": 15,
+      "description": "Ravindra Jadeja hits a six and a four off the last two balls of Mohit Sharma's final over to seal a thrilling victory for CSK."
+    }
+  ],
+  "match_id": "ipl_2023_final_chennai_super_kings_vs_gujarat_titans_47558"
+}

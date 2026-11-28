@@ -1,0 +1,43 @@
+[
+  {
+    "over": 3.2,
+    "hype_score": 0.8,
+    "comment_count": 1,
+    "sample_comments": [
+      "Suyash Sharma is a mystery spinner alright, two wickets in one over and PBKS batters have no clue"
+    ]
+  },
+  {
+    "over": 3.3,
+    "hype_score": 0.8,
+    "comment_count": 1,
+    "sample_comments": [
+      "PBKS top order has completely fallen apart, this is a disaster start"
+    ]
+  },
+  {
+    "over": 8.4,
+    "hype_score": 0.8,
+    "comment_count": 1,
+    "sample_comments": [
+      "70 for 7?! how did Punjab collapse this badly in a Qualifier"
+    ]
+  },
+  {
+    "over": 8.5,
+    "hype_score": 0.7,
+    "comment_count": 1,
+    "sample_comments": [
+      "this is embarrassing honestly, PBKS were on top of the table all season and now this"
+    ]
+  },
+  {
+    "over": 10.0,
+    "hype_score": 0.85,
+    "comment_count": 3,
+    "sample_comments": [
+      "RCB chase it down in 10 overs, straight into the final without breaking a sweat",
+      "RCB looking so dominant right now, this bodes well for the final"
+    ]
+  }
+]
