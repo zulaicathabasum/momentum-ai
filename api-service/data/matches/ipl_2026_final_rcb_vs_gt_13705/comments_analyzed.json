@@ -1,0 +1,58 @@
+[
+  {
+    "over": 5,
+    "text": "KOHLI VS RASHID! ABSOLUTE CINEMA! 🔥 He is treating the best spinner in the world like a club bowler!",
+    "timestamp": "2026-05-31T19:0:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 5,
+    "text": "Did Kohli really just hit Rashid for three fours in a row?! I'm having a heart attack.",
+    "timestamp": "2026-05-31T19:3:00",
+    "sentiment_score": 0.8,
+    "emotion": "shocked"
+  },
+  {
+    "over": 14,
+    "text": "NOOO! Just when we needed them to stay till the end. Game on, GT is crawling back!",
+    "timestamp": "2026-05-31T19:6:00",
+    "sentiment_score": -0.6,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 14,
+    "text": "WHAT A CATCH! That partnership was killing us. Gujarat is right back in this final!",
+    "timestamp": "2026-05-31T19:9:00",
+    "sentiment_score": 0.8,
+    "emotion": "excited"
+  },
+  {
+    "over": 19,
+    "text": "That 19th over was pure art. Absolute masterclass in death bowling under extreme pressure! 🥶",
+    "timestamp": "2026-05-31T19:12:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 19,
+    "text": "Two wickets and only 6 runs?! We choked at the worst possible time. I'm literally crying.",
+    "timestamp": "2026-05-31T19:15:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 20,
+    "text": "EALA SALA CUP NAMDE IS NO LONGER A MEME! WE ACTUALLY WON IT! 😭😭🏆",
+    "timestamp": "2026-05-31T19:18:00",
+    "sentiment_score": 1,
+    "emotion": "excited"
+  },
+  {
+    "over": 20,
+    "text": "Heartbroken. Played like champions all season just to bottle the final over. GG RCB.",
+    "timestamp": "2026-05-31T19:21:00",
+    "sentiment_score": -0.8,
+    "emotion": "heartbroken"
+  }
+]

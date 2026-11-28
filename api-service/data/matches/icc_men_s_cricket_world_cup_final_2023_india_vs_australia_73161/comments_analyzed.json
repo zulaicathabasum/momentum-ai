@@ -1,0 +1,72 @@
+[
+  {
+    "over": 5,
+    "text": "Captain's knock! Rohit is playing fearless cricket, what a start! 🔥",
+    "timestamp": "2023-11-19T19:0:00",
+    "sentiment_score": 0.9,
+    "emotion": "excited"
+  },
+  {
+    "over": 5,
+    "text": "NOOO Rohit why'd you play that shot?! We needed you today! 💔",
+    "timestamp": "2023-11-19T19:3:00",
+    "sentiment_score": -0.8,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 10,
+    "text": "Absolute nightmare powerplay. Silence in the stadium right now. 😰",
+    "timestamp": "2023-11-19T19:6:00",
+    "sentiment_score": -0.8,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 10,
+    "text": "Here we go again... collapsing in a knockout match as usual. Unbelievable.",
+    "timestamp": "2023-11-19T19:9:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 28,
+    "text": "Kohli and Rahul are holding the fort together. Come on boys! 🇮🇳",
+    "timestamp": "2023-11-19T19:12:00",
+    "sentiment_score": 0.8,
+    "emotion": "excited"
+  },
+  {
+    "over": 28,
+    "text": "Inches away from the stumps... and he's gone. Cummins you beauty! 🇦🇺",
+    "timestamp": "2023-11-19T19:15:00",
+    "sentiment_score": 0.8,
+    "emotion": "excited"
+  },
+  {
+    "over": 47,
+    "text": "Head has single-handedly broken a billion hearts today. Phenomenal knock though. 🥶",
+    "timestamp": "2023-11-19T19:18:00",
+    "sentiment_score": -0.4,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 47,
+    "text": "A hundred in a World Cup final in India? Absolute masterclass! 🐐",
+    "timestamp": "2023-11-19T19:21:00",
+    "sentiment_score": 1,
+    "emotion": "excited"
+  },
+  {
+    "over": 43,
+    "text": "The silence in this stadium is deafening. Well played Australia, six times champs. 👏",
+    "timestamp": "2023-11-19T19:24:00",
+    "sentiment_score": -0.6,
+    "emotion": "heartbroken"
+  },
+  {
+    "over": 43,
+    "text": "Heartbroken. Undefeated tournament run just to choke in the final. Tears in my eyes. 😭",
+    "timestamp": "2023-11-19T19:27:00",
+    "sentiment_score": -0.9,
+    "emotion": "heartbroken"
+  }
+]

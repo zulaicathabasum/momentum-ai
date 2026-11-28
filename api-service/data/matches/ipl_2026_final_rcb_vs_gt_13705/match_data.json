@@ -1,0 +1,38 @@
+{
+  "title": "IPL 2026 Final: RCB vs GT",
+  "date": "2026-05-31",
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "result": "Royal Challengers Bengaluru won by 14 runs",
+  "player_of_match": "Virat Kohli",
+  "innings": [
+    {
+      "team": "Royal Challengers Bengaluru",
+      "total": "212/4",
+      "overs": 20
+    },
+    {
+      "team": "Gujarat Titans",
+      "total": "198/7",
+      "overs": 20
+    }
+  ],
+  "key_moments": [
+    {
+      "over": 5,
+      "description": "Virat Kohli accelerates in the Powerplay, hitting three consecutive boundaries off Rashid Khan."
+    },
+    {
+      "over": 14,
+      "description": "A crucial 95-run partnership is broken as GT picks up a sharp caught-behind dismissal."
+    },
+    {
+      "over": 19,
+      "description": "Death-over specialist bowls tight yorkers, conceding only 6 runs and taking two crucial wickets to turn the match."
+    },
+    {
+      "over": 20,
+      "description": "Defending 22 runs, RCB's pace bowler holds his nerve against the lower order, sealing the maiden IPL trophy."
+    }
+  ],
+  "match_id": "ipl_2026_final_rcb_vs_gt_13705"
+}

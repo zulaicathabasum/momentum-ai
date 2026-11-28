@@ -54,5 +54,21 @@
     "format": "AI Generated",
     "result": "Chennai Super Kings won by 27 runs",
     "source": "ai_generated"
+  },
+  {
+    "id": "icc_men_s_cricket_world_cup_final_2023_india_vs_australia_73161",
+    "title": "ICC Men's Cricket World Cup Final 2023 - India vs Australia",
+    "date": "2023-11-19",
+    "format": "AI Generated",
+    "result": "Australia won by 6 wickets",
+    "source": "ai_generated"
+  },
+  {
+    "id": "ipl_2026_final_rcb_vs_gt_13705",
+    "title": "IPL 2026 Final: RCB vs GT",
+    "date": "2026-05-31",
+    "format": "AI Generated",
+    "result": "Royal Challengers Bengaluru won by 14 runs",
+    "source": "ai_generated"
   }
 ]

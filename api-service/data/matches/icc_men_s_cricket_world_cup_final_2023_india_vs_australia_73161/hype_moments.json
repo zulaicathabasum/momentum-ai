@@ -1,0 +1,47 @@
+[
+  {
+    "over": 5,
+    "hype_score": 0.85,
+    "comment_count": 2,
+    "sample_comments": [
+      "Captain's knock! Rohit is playing fearless cricket, what a start! 🔥",
+      "NOOO Rohit why'd you play that shot?! We needed you today! 💔"
+    ]
+  },
+  {
+    "over": 10,
+    "hype_score": 0.85,
+    "comment_count": 2,
+    "sample_comments": [
+      "Absolute nightmare powerplay. Silence in the stadium right now. 😰",
+      "Here we go again... collapsing in a knockout match as usual. Unbelievable."
+    ]
+  },
+  {
+    "over": 28,
+    "hype_score": 0.8,
+    "comment_count": 2,
+    "sample_comments": [
+      "Kohli and Rahul are holding the fort together. Come on boys! 🇮🇳",
+      "Inches away from the stumps... and he's gone. Cummins you beauty! 🇦🇺"
+    ]
+  },
+  {
+    "over": 43,
+    "hype_score": 0.75,
+    "comment_count": 2,
+    "sample_comments": [
+      "The silence in this stadium is deafening. Well played Australia, six times champs. 👏",
+      "Heartbroken. Undefeated tournament run just to choke in the final. Tears in my eyes. 😭"
+    ]
+  },
+  {
+    "over": 47,
+    "hype_score": 0.7,
+    "comment_count": 2,
+    "sample_comments": [
+      "Head has single-handedly broken a billion hearts today. Phenomenal knock though. 🥶",
+      "A hundred in a World Cup final in India? Absolute masterclass! 🐐"
+    ]
+  }
+]

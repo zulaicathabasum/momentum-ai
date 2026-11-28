@@ -1,0 +1,42 @@
+{
+  "title": "ICC Men's Cricket World Cup Final 2023 - India vs Australia",
+  "date": "2023-11-19",
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "result": "Australia won by 6 wickets",
+  "player_of_match": "Travis Head",
+  "innings": [
+    {
+      "team": "India",
+      "total": "240",
+      "overs": 50
+    },
+    {
+      "team": "Australia",
+      "total": "241/4",
+      "overs": 43
+    }
+  ],
+  "key_moments": [
+    {
+      "over": 5,
+      "description": "Rohit Sharma starts aggressively, hitting boundaries before being dismissed for 47."
+    },
+    {
+      "over": 10,
+      "description": "India lose early wickets in the powerplay, putting pressure on the middle order."
+    },
+    {
+      "over": 28,
+      "description": "Virat Kohli and KL Rahul rebuild cautiously with a crucial partnership, but Kohli is bowled by Pat Cummins for 54."
+    },
+    {
+      "over": 47,
+      "description": "Travis Head scores a brilliant century, silencing the massive Indian crowd."
+    },
+    {
+      "over": 43,
+      "description": "Glenn Maxwell hits the winning runs, securing Australia's sixth World Cup title."
+    }
+  ],
+  "match_id": "icc_men_s_cricket_world_cup_final_2023_india_vs_australia_73161"
+}
